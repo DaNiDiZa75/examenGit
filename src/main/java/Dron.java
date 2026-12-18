@@ -60,5 +60,7 @@ public class Dron {
     void mostrarEstado() {
         System.out.println("DRON -> Altura: " + altura + " m | Batería: " + bateria + "% | En vuelo: " + enVuelo);
     }
+    
+    //esto es un cambio porque antes añadi mostrar estado sin querer
 
 }
